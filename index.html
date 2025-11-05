@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio 01</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        font-family: "Arial Narrow", Arial, sans-serif;
+        background: #fff;
+        color: #111;
+        font-size: 16px;
+        line-height: 1.4;
+      }
+
+      .wrap {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px 16px 8px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 18px;
+        font-weight: normal;
+        margin: 22px 0 10px;
+      }
+
+      .project {
+        margin: 8px 0 24px;
+      }
+
+      .image-row {
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        width: 100vw;
+        box-sizing: border-box;
+
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        padding: 0;
+      }
+
+      .image-row::-webkit-scrollbar {
+        height: 12px;
+      }
+      .image-row::-webkit-scrollbar-track {
+        background: #eee;
+      }
+      .image-row::-webkit-scrollbar-thumb {
+        background: #bbb;
+      }
+
+      .image-row img {
+        width: 40vw;
+        max-width: 800px;
+        height: auto;
+        flex-shrink: 0;
+        object-fit: cover;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap">
+      <h1>Herdimas Anggara</h1>
+      <p style="margin: 0 0 6px 0">herdimas.anggara@gmail.com</p>
+    </header>
+
+    <main>
+      <section class="project">
+        <div class="image-row">
+          <img src="https://picsum.photos/seed/p1a/1600/1100" alt="" />
+          <img src="https://picsum.photos/seed/p1b/1600/1100" alt="" />
+          <img src="https://picsum.photos/seed/p1c/1600/1100" alt="" />
+        </div>
+      </section>
+
+      <section class="project">
+        <div class="wrap"><h2>Project 02</h2></div>
+        <div class="image-row">
+          <img src="https://picsum.photos/seed/p2a/1600/1100" alt="" />
+          <img src="https://picsum.photos/seed/p2b/1600/1100" alt="" />
+          <img src="https://picsum.photos/seed/p2c/1600/1100" alt="" />
+        </div>
+      </section>
+
+      <section class="project">
+        <div class="wrap"><h2>Project 03</h2></div>
+        <div class="image-row">
+          <img src="https://picsum.photos/seed/p3a/1600/1100" alt="" />
+          <img src="https://picsum.photos/seed/p3b/1600/1100" alt="" />
+          <img src="https://picsum.photos/seed/p3c/1600/1100" alt="" />
+        </div>
+      </section>
+
+      <!-- Duplicate more projects as needed -->
+    </main>
+  </body>
+</html>
